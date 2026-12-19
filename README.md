@@ -2,13 +2,11 @@
 
 A personal workspace for 3D printing, 3D modelling, and experiments involving the extraction and preparation of digital assets for physical printing.
 
-The original repository was created with only a short note — `STL Fusion Creality`. The exact initial scope is not fully documented. The description below reconstructs the likely direction from later recollections and should be treated as a working concept, not a confirmed record of every original intention.
-
 ## Main Direction
 
 Explore workflows for turning digital 3D assets into printable physical objects, using tools such as Blender and 3D printing software.
 
-One remembered experiment involved trying to extract a playable character (avatar) from a video game in order to create a physical figurine. The character model was not successfully recovered. During the attempt, various game environment textures and assets — including textures of walls, trees, and other scenery — were extracted instead.
+Experiment involved trying to extract a playable character (avatar) from a video game in order to create a physical figurine. The character model was not successfully recovered. During the attempt, various game environment textures and assets — including textures of walls, trees, and other scenery — were extracted instead.
 
 This suggests a possible focus on **game asset extraction and conversion for 3D printing**, while keeping the broader 3D modelling and printing scope open.
 
